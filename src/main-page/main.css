@@ -211,3 +211,22 @@ input:checked+.slider:before {
 .link:last-of-type{
     margin-bottom: 10px;
 }
+
+@media screen and (max-width:768px) {
+
+    #nav{
+        padding-right: 8vw;
+    }
+
+    #nav>p {
+        font-size: 1.3rem;
+    }
+
+    #slider-holder{
+        left: 18vw;
+    }
+
+    #main-section{
+        width: 85%;
+    }
+}
