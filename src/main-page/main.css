@@ -1,0 +1,213 @@
+@font-face {
+    font-family: 'yekan';
+    src: url('../files/Yekan.ttf');
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    direction: rtl;
+    font-family: 'yekan';
+    font-size: x-large;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradient 7s ease infinite;
+    height: 100vh;
+    color: #222;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background: linear-gradient(-45deg, #964b35, #8a244b, #176f8f, #13715b);
+    background-size: 400% 400%;
+    animation: gradient 7s ease infinite;
+    height: 100vh;
+    color: #eee;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    width: 100px;
+    height: 50px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: yellow;
+    transition: 1s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    font-family: "Font Awesome 6 Free";
+    text-align: center;
+    line-height: 46px;
+    color: yellow;
+    font-size: 150%;
+    content: "\f185";
+    height: 46px;
+    width: 46px;
+    left: 4px;
+    bottom: 2px;
+    background-color: black;
+    transition: all 1s;
+    border-radius: 50%;
+}
+
+input:checked+.slider {
+    background-color: #113655;
+}
+
+input:checked+.slider::before{
+    transition: all 1s;
+    font-family: "Font Awesome 6 Free";
+    content: "\f186";
+    color: #113655;
+    background-color: white;
+}
+
+input:checked+.slider:before {
+    transform: translateX(46px);
+}
+
+#nav {
+    padding: 25px 50px 0;
+}
+
+#nav p {
+    font-size: 160%;
+    display: inline-block;
+}
+
+#slider-holder{
+    display: inline-block;
+    position: absolute;
+    left: 100px;
+}
+
+.content {
+    height: 0px;
+    overflow: hidden;
+    transition: height 0.5s ease;
+    text-align: center;
+}
+
+#main-section {
+    border-radius: 20px;
+    width: 40%;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%, -50%);
+    padding: 0;
+    border: 2px solid #000;
+}
+
+.toggle-btn {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border-bottom: #000;
+    text-align: center;
+    text-decoration: none;
+    font-size: x-large;
+    font-family: "yekan";
+    cursor: pointer;
+  }
+  .toggle-btn span {
+    position: absolute;
+    display: block;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 100%);
+    -webkit-transition: width 0.4s ease-in-out, height 0.4s ease-in-out;
+    transition: width 0.4s ease-in-out, height 0.4s ease-in-out;
+    -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+    z-index: -1;
+  }
+  /* .toggle-btn:hover {
+    color: #000;
+  } */
+  .toggle-btn:hover span {
+    width: 225%;
+    height: 562.5px;
+  }
+  .toggle-btn:active {
+    background: linear-gradient(90deg,rgba(253, 29, 29, 1) 0%, rgba(131, 58, 180, 1) 100%);
+  }
+
+  .dark-section {
+    border: 2px solid #fff !important;
+}
+
+  .toggle-btn .dark-section {
+    border-bottom: #fff;
+  }
+  
+#pointer{
+    display: inline;
+    margin-right: 20px;
+    margin-top: -10px;
+    position: absolute;
+    transform: rotate(-90deg);
+    font-size: 150%;
+    transition: 0.3s;
+}
+
+.titr{
+    text-align: right;
+    margin: 10px;
+    width: 100%;
+    font-size: 1.2rem;
+}
+
+.link{
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+    font-size: 1rem;
+    text-align: right;
+    margin-right: 30px;
+}
+
+.link:last-of-type{
+    margin-bottom: 10px;
+}
